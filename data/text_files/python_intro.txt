@@ -1,0 +1,14 @@
+Python is a high-level, interpreted programming language known for its simplicity and readability. It supports multiple programming paradigms, including procedural, object-oriented, and functional programming. Python's extensive standard library and vibrant community make it a popular choice for web development, data analysis, artificial intelligence, scientific computing, and more.
+    Introduction to Python Programming
+Python is a high-level, interpreted, general-purpose programming language known for its simple syntax and readability.
+
+Python was created by Guido van Rossum and first released in 1991.
+
+It is widely used in:
+- Web development
+- Artificial Intelligence and Machine Learning
+- Data Science
+- Automation
+- Cybersecurity
+- Software development
+- Generative AI and RAG applications
